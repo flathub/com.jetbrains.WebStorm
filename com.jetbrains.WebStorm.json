@@ -35,8 +35,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "sha256": "ec066b78e09be654444bc16c0fea68607592aa616cceead23ef8ec17a0932f5d",
-                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.0.1.tar.gz",
+                    "sha256": "5e71f928b8606196569fa94388dccc5e8b8ac0b61b534473b8ce17ef775e5db1",
+                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.tar.gz",
                     "x-checker-data": {
                         "code": "WS",
                         "is-main-source": true,
@@ -49,8 +49,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "sha256": "021fac7ad63b0944a987bad5e3ae4d8b9a082389c074daebe7fbd0f3f404860e",
-                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.0.1-aarch64.tar.gz",
+                    "sha256": "3916f4bfc9b5491421f883ec5bf6451b1ca8da7ef563a8b812ffb70a6b667615",
+                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1-aarch64.tar.gz",
                     "x-checker-data": {
                         "code": "WS",
                         "is-main-source": true,
@@ -87,8 +87,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.4.tar.xz",
-                    "sha256": "d08b05526c2cb7966a5fb79210d6112b1aca3d135f315c1b302e14b4b0297dac",
+                    "url": "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.6.tar.xz",
+                    "sha256": "b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 5356,
