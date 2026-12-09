@@ -80,6 +80,19 @@
     </screenshots>
     <!-- https://data.services.jetbrains.com/products/releases?code=WS&type=release&latest=true -->
     <releases>
+        <release version="2026.3.1" date="2026-12-08">
+            <url type="details">https://youtrack.jetbrains.com/articles/WEB-A-233538894</url>
+            <description>
+                <p>What's fixed:</p>
+                <ul>
+                    <li>We've fixed a problem with showing inlay hints in the editor with the TypeScript-Go service bundled (WEB-80705).</li>
+                    <li>We've fixed a problem with secondary text duplicates that occurred when adding chips from <em>Figma Inspect</em> to the <em>Air Agent</em> (WEB-80589).</li>
+                    <li>We've improved the TypeScript 7 (Native) support by implementing sending <code>runExternalCode</code>, so <code>tsconfig</code> content mappers work (WEB-80205).</li>
+                    <li>We've implemented support for TypeScript 7.1 content mappers in the TypeScript 7 (Native) service (WEB-80434).</li>
+                </ul>
+                <p>For more details, please see the release notes.</p>
+            </description>
+        </release>
         <release version="2026.3.0.1" date="2026-11-24">
             <url type="details">https://youtrack.jetbrains.com/articles/WEB-A-233538887</url>
             <description>
@@ -129,17 +142,6 @@
                     <li>We've fixed parsing in Angular applications, so <code>@default never</code> in template <code>@switch</code> blocks is no longer reported as unknown block.</li>
                     <li>We've fixed the issue with CSS pseudo-selectors being reported as unknown on disabling the <em>Images</em> plugin.</li>
                     <li>We've added support for comments in HTML tags in Svelte applications.</li>
-                </ul>
-                <p>For more details, please see the release notes.</p>
-            </description>
-        </release>
-        <release version="2026.2.2" date="2026-09-03">
-            <url type="details">https://youtrack.jetbrains.com/articles/WEB-A-233538863</url>
-            <description>
-                <ul>
-                    <li>Updating a backend-only plugin no longer causes updating the plugin on the frontend.</li>
-                    <li>We've fixed an IDE freeze in Dev Containers.</li>
-                    <li>We've improved the appearance of the <em>Settings | Tools | MCP Server | Exposed Tools</em> page.</li>
                 </ul>
                 <p>For more details, please see the release notes.</p>
             </description>
