@@ -6,7 +6,7 @@
     "command": "webstorm-wrapper",
     "finish-args": [
         "--device=dri",
-        "--env=FLATPAK_ENABLE_SDK_EXT=node24",
+        "--env=FLATPAK_ENABLE_SDK_EXT=node26",
         "--filesystem=home",
         "--share=ipc",
         "--share=network",
