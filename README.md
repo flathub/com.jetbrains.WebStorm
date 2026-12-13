@@ -35,5 +35,5 @@ $ ls /app/bin (bundled with this flatpak)
 ## Node.js extensions
 To get support for Node.js, you have to install SDK extension
 ```
-$ flatpak install flathub org.freedesktop.Sdk.Extension.node24
+$ flatpak install flathub org.freedesktop.Sdk.Extension.node26
 ```
