@@ -80,6 +80,19 @@
     </screenshots>
     <!-- https://data.services.jetbrains.com/products/releases?code=WS&type=release&latest=true -->
     <releases>
+        <release version="2026.3.2" date="2026-12-17">
+            <url type="details">https://youtrack.jetbrains.com/articles/WEB-A-233538898</url>
+            <description>
+                <p>WebStorm 2026.3.2 is out, fixing security issues.</p>
+                <p>To learn more about the vulnerabilities fixed in this release, check out our Security Bulletin for WebStorm-specific and IntelliJ Platform issues. Security bulletins are usually published a few days after the release date.</p>
+                <p>What's fixed:</p>
+                <ul>
+                    <li>We've implemented IDE Browser: let Air agents check the running app in a browser inside the IDE (WEB-81097).</li>
+                    <li>We've fixed dragging selected code inserts clipboard content with MDX plugin (WEB-80501).</li>
+                </ul>
+                <p>For more details, please refer to the release notes.</p>
+            </description>
+        </release>
         <release version="2026.3.1" date="2026-12-08">
             <url type="details">https://youtrack.jetbrains.com/articles/WEB-A-233538894</url>
             <description>
@@ -126,22 +139,6 @@
                     <li>We've implemented correct type inference in Angular templates with the service-powered type engine used in Angular projects.</li>
                     <li>We've restored resolution for <code>bootstrap-vue</code> components.</li>
                     <li>Oracle's fixes have been integrated into JBR.</li>
-                </ul>
-                <p>For more details, please see the release notes.</p>
-            </description>
-        </release>
-        <release version="2026.2.3" date="2026-09-17">
-            <url type="details">https://youtrack.jetbrains.com/articles/WEB-A-233538866</url>
-            <description>
-                <p>What's fixed:</p>
-                <ul>
-                    <li>We've updated the empty-state text in the <em>Currently selected</em> section of the <em>Figma Connect</em> tool window for the sake of clarity.</li>
-                    <li>We've fixed inconsistent <em>AI Assistant plugin</em> installation status shown in the <em> Figma Connect</em> wizard.</li>
-                    <li>We've fixed the <code>Unexpected term</code> error in Sass when namespaced functions or variables are used as <code>calc()</code> arguments.</li>
-                    <li>We've fixed a problem with loading a base reporter from <code>./lib/reporters/base.js</code> when running Mocha 12 tests.</li>
-                    <li>We've fixed parsing in Angular applications, so <code>@default never</code> in template <code>@switch</code> blocks is no longer reported as unknown block.</li>
-                    <li>We've fixed the issue with CSS pseudo-selectors being reported as unknown on disabling the <em>Images</em> plugin.</li>
-                    <li>We've added support for comments in HTML tags in Svelte applications.</li>
                 </ul>
                 <p>For more details, please see the release notes.</p>
             </description>

@@ -35,8 +35,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "sha256": "5e71f928b8606196569fa94388dccc5e8b8ac0b61b534473b8ce17ef775e5db1",
-                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.tar.gz",
+                    "sha256": "3ae3dd587adba8f1c40f234dec92c6014648ad5b6fda2edbbaf83b653e2c7e99",
+                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.tar.gz",
                     "x-checker-data": {
                         "code": "WS",
                         "is-main-source": true,
@@ -49,8 +49,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "sha256": "3916f4bfc9b5491421f883ec5bf6451b1ca8da7ef563a8b812ffb70a6b667615",
-                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1-aarch64.tar.gz",
+                    "sha256": "87d36b7a1af0eb32f27a2e5145ce22a5c97a9c379cffd1326ed56e55d2a25997",
+                    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2-aarch64.tar.gz",
                     "x-checker-data": {
                         "code": "WS",
                         "is-main-source": true,
